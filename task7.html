@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type=" text" placeholder="Enter a task">
+    <button>add</button>
+    <button class="del">delete</button>
+    <ol></ol>
+
+
+
+
+    <script>
+         // selecting it
+
+        let input = document.querySelector("input")
+        let button=document.querySelector("button")
+        let del =document.querySelector(".del")
+        let ol=document.querySelector("ol")
+    
+
+        button.addEventListener("click",()=>{
+             let inputval= input.value
+             let li = document.createElement("li")
+             li.innerText=inputval
+             ol.append(li)
+              del.addEventListener("click",()=>{
+              li.remove()
+        })
+
+         input.value=""
+        })
+
+       
+
+    
+    </script>
+</body>
+</html>
